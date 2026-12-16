@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-pixel.png" alt="Oliver Oravec: IT student at SPŠE Prešov, now building Grow a Cloud" width="100%">
+  <img src="assets/header-pixel-v2.png" alt="Oliver Oravec: IT student at SPŠE Prešov, ORVC Studios, now building Grow a Cloud" width="100%">
 </p>
 
 IT student at **SPŠE Prešov** (Slovakia), into programming, networking and game development.
@@ -7,7 +7,7 @@ IT student at **SPŠE Prešov** (Slovakia), into programming, networking and gam
 ## ☁️ Featured project: Grow a Cloud
 
 <a href="https://github.com/abojklo/grow-a-cloud">
-  <img src="https://raw.githubusercontent.com/abojklo/grow-a-cloud/main/assets/banner.png" alt="Grow a Cloud" width="100%">
+  <img src="https://raw.githubusercontent.com/abojklo/grow-a-cloud/main/assets/banner-orvc.png" alt="Grow a Cloud" width="100%">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@ IT student at **SPŠE Prešov** (Slovakia), into programming, networking and gam
   <a href="https://github.com/abojklo/grow-a-cloud/blob/main/updates/09-winter-update.md"><img src="https://img.shields.io/badge/Latest-Winter_Update-7CC7FF?style=for-the-badge" alt="Latest: Winter Update"></a>
 </p>
 
-A Roblox game about farming clouds on your own floating sky island: plant cloud seeds, water them and watch them rain
+A Roblox game by **ORVC Studios** about farming clouds on your own floating sky island: plant cloud seeds, water them and watch them rain
 coins. Weather mutations, trading, sky fishing, Ascension and weekly events, in about 45,000 lines of Luau.
 
 **Latest updates:**
