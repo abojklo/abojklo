@@ -1,4 +1,6 @@
-### Hi, I'm Oliver 👋
+<p align="center">
+  <img src="assets/header.png" alt="Oliver Oravec: IT student at SPŠE Prešov" width="100%">
+</p>
 
 IT student at **SPŠE Prešov** (Slovakia), into programming, networking and game development.
 
