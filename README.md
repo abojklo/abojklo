@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Oliver Oravec: IT student at SPŠE Prešov, now building Grow a Cloud" width="100%">
+  <img src="assets/header-pixel.png" alt="Oliver Oravec: IT student at SPŠE Prešov, now building Grow a Cloud" width="100%">
 </p>
 
 IT student at **SPŠE Prešov** (Slovakia), into programming, networking and game development.
