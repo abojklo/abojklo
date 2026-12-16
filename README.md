@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-pixel-v3.png" alt="Oliver Oravec: IT student at SPŠE Prešov, ORVC Studios, now building Grow a Cloud" width="100%">
+  <img src="assets/header-pixel-v4.png" alt="Oliver Oravec: IT student at SPŠE Prešov, ORVC Studios, now building Grow a Cloud" width="100%">
 </p>
 
 IT student at **SPŠE Prešov** (Slovakia), into programming, networking and game development.
@@ -7,7 +7,7 @@ IT student at **SPŠE Prešov** (Slovakia), into programming, networking and gam
 ## ☁️ Featured project: Grow a Cloud
 
 <a href="https://github.com/abojklo/grow-a-cloud">
-  <img src="https://raw.githubusercontent.com/abojklo/grow-a-cloud/main/assets/banner-pixel.png" alt="Grow a Cloud" width="100%">
+  <img src="https://raw.githubusercontent.com/abojklo/grow-a-cloud/main/assets/banner-pixel-v2.png" alt="Grow a Cloud" width="100%">
 </a>
 
 <p align="center">
