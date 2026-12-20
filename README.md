@@ -27,13 +27,13 @@ coins. Weather mutations, trading, sky fishing, Ascension and weekly events, in 
 
 ## 🏋️ Featured project: Lith (formerly IronRank)
 
-<a href="https://github.com/abojklo/ironrank">
-  <img src="https://raw.githubusercontent.com/abojklo/ironrank/main/assets/banner-pixel-v3.png" alt="Lith" width="100%">
+<a href="https://github.com/abojklo/lith">
+  <img src="https://raw.githubusercontent.com/abojklo/lith/main/assets/banner-pixel-v3.png" alt="Lith" width="100%">
 </a>
 
 <p align="center">
-  <a href="https://github.com/abojklo/ironrank"><img src="https://img.shields.io/badge/Versions-5_releases-E8B030?style=for-the-badge" alt="Versions: 5 releases"></a>
-  <a href="https://github.com/abojklo/ironrank/blob/main/updates/v1.4.md"><img src="https://img.shields.io/badge/Latest-v1.4-111111?style=for-the-badge" alt="Latest: v1.4"></a>
+  <a href="https://github.com/abojklo/lith"><img src="https://img.shields.io/badge/Versions-5_releases-E8B030?style=for-the-badge" alt="Versions: 5 releases"></a>
+  <a href="https://github.com/abojklo/lith/blob/main/updates/v1.4.md"><img src="https://img.shields.io/badge/Latest-v1.4-111111?style=for-the-badge" alt="Latest: v1.4"></a>
   <img src="https://img.shields.io/badge/iPhone_%26_Android-in_testing-3F444B?style=for-the-badge" alt="iPhone and Android, in testing">
 </p>
 
@@ -42,11 +42,11 @@ Legend. It plans your workouts and weights, shows a body map of what you trained
 your real calorie burn. Built in SwiftUI for iPhone and Kotlin for Android.
 
 **Latest versions:**
-✏️ [v1.4 Your plan, your way](https://github.com/abojklo/ironrank/blob/main/updates/v1.4.md) ·
-🍌 [v1.3 Smarter food photos](https://github.com/abojklo/ironrank/blob/main/updates/v1.3.md) ·
-📸 [v1.2 Food photos on Android](https://github.com/abojklo/ironrank/blob/main/updates/v1.2.md) ·
-🍽️ [v1.1 The Food update](https://github.com/abojklo/ironrank/blob/main/updates/v1.1.md) ·
-[all versions →](https://github.com/abojklo/ironrank#-versions)
+✏️ [v1.4 Your plan, your way](https://github.com/abojklo/lith/blob/main/updates/v1.4.md) ·
+🍌 [v1.3 Smarter food photos](https://github.com/abojklo/lith/blob/main/updates/v1.3.md) ·
+📸 [v1.2 Food photos on Android](https://github.com/abojklo/lith/blob/main/updates/v1.2.md) ·
+🍽️ [v1.1 The Food update](https://github.com/abojklo/lith/blob/main/updates/v1.1.md) ·
+[all versions →](https://github.com/abojklo/lith#-versions)
 
 ## 🛠️ What I work with
 
