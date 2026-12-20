@@ -28,7 +28,7 @@ coins. Weather mutations, trading, sky fishing, Ascension and weekly events, in 
 ## 🏋️ Featured project: Lith (formerly IronRank)
 
 <a href="https://github.com/abojklo/ironrank">
-  <img src="https://raw.githubusercontent.com/abojklo/ironrank/main/assets/banner-pixel-v2.png" alt="IronRank" width="100%">
+  <img src="https://raw.githubusercontent.com/abojklo/ironrank/main/assets/banner-pixel-v3.png" alt="Lith" width="100%">
 </a>
 
 <p align="center">
