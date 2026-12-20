@@ -33,7 +33,7 @@ coins. Weather mutations, trading, sky fishing, Ascension and weekly events, in 
 
 <p align="center">
   <a href="https://github.com/abojklo/lith"><img src="https://img.shields.io/badge/Versions-5_releases-E8B030?style=for-the-badge" alt="Versions: 5 releases"></a>
-  <a href="https://github.com/abojklo/lith/blob/main/updates/v1.5.1.md"><img src="https://img.shields.io/badge/Latest-v1.5.1-111111?style=for-the-badge" alt="Latest: v1.5.1"></a>
+  <a href="https://github.com/abojklo/lith/blob/main/updates/v1.5.2.md"><img src="https://img.shields.io/badge/Latest-v1.5.2-111111?style=for-the-badge" alt="Latest: v1.5.2"></a>
   <img src="https://img.shields.io/badge/iPhone_%26_Android-in_testing-3F444B?style=for-the-badge" alt="iPhone and Android, in testing">
 </p>
 
