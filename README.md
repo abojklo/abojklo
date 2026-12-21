@@ -33,7 +33,7 @@ coins. Weather mutations, trading, sky fishing, Ascension and weekly events, in 
 
 <p align="center">
   <a href="https://github.com/abojklo/lith"><img src="https://img.shields.io/badge/Versions-5_releases-E8B030?style=for-the-badge" alt="Versions: 5 releases"></a>
-  <a href="https://github.com/abojklo/lith/blob/main/updates/v1.5.2.md"><img src="https://img.shields.io/badge/Latest-v1.5.2-111111?style=for-the-badge" alt="Latest: v1.5.2"></a>
+  <a href="https://github.com/abojklo/lith/blob/main/updates/v1.6.0.md"><img src="https://img.shields.io/badge/Latest-v1.6.0-111111?style=for-the-badge" alt="Latest: v1.6.0"></a>
   <img src="https://img.shields.io/badge/iPhone_%26_Android-in_testing-3F444B?style=for-the-badge" alt="iPhone and Android, in testing">
 </p>
 
@@ -42,6 +42,7 @@ Legend. It plans your workouts and weights, shows a body map of what you trained
 your real calorie burn. Built in SwiftUI for iPhone and Kotlin for Android.
 
 **Latest versions:**
+🔐 [v1.6.0 Accounts, backups and glutes](https://github.com/abojklo/lith/blob/main/updates/v1.6.0.md) ·
 🥙 [v1.5 Food, made simple](https://github.com/abojklo/lith/blob/main/updates/v1.5.md) ·
 ✏️ [v1.4 Your plan, your way](https://github.com/abojklo/lith/blob/main/updates/v1.4.md) ·
 🍌 [v1.3 Smarter food photos](https://github.com/abojklo/lith/blob/main/updates/v1.3.md) ·
